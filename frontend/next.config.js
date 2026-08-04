@@ -2,9 +2,6 @@
 const nextConfig = {
   reactStrictMode: true,
   swcMinify: true,
-  env: {
-    REACT_APP_CLUSTER: process.env.REACT_APP_CLUSTER,
-  },
   images: {
     remotePatterns: [
       {
